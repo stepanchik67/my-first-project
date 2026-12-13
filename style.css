@@ -1,0 +1,694 @@
+/*  Базовая настройка размеров (rem) */
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+/* Базовый сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* =========================================
+   NAVBAR (fixed)
+   ========================================= */
+.navbar {
+    background-color: #333;
+    padding: 0.9375rem;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    margin: 0 0.9375rem;
+    font-size: 1.125rem;
+    padding-bottom: 0.3125rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffcc00;
+}
+
+.nav-link.active {
+    color: #ffcc00;
+    font-weight: bold;
+    border-bottom: 0.125rem solid #ffcc00;
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+.hero-banner {
+    background-image:
+        linear-gradient(135deg, rgba(106, 17, 203, 0.8) 0%, rgba(37, 117, 252, 0.8) 100%),
+        url('https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=2000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 3.75rem 1.25rem;
+    padding-top: 7.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    min-height: 21.875rem;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 0.625rem;
+    text-shadow: 0.125rem 0.125rem 0.25rem rgba(0,0,0,0.3);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.hero-photo {
+    width: 11.25rem;
+    height: 11.25rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0.3125rem solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0.625rem 1.25rem rgba(0,0,0,0.3);
+}
+
+/* =========================================
+   CONTENT
+   ========================================= */
+.content-wrapper {
+    max-width: 56.25rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+}
+
+h1 {
+    margin-bottom: 0.9375rem;
+}
+
+p {
+    margin-bottom: 1.25rem;
+}
+
+.profile-card {
+    width: 18.75rem;
+    background-color: #ffffff;
+    border-radius: 0.625rem;
+    padding: 1.25rem;
+    text-align: center;
+    box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.1);
+    margin: 2.5rem auto;
+}
+
+.profile-card img {
+    border-radius: 50%;
+    margin-bottom: 0.625rem;
+}
+
+.profile-card h2 {
+    margin-bottom: 0.3125rem;
+}
+
+.profile-card p {
+    margin-bottom: 0.9375rem;
+    color: #666;
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+.btn {
+    display: inline-block;
+    padding: 0.625rem 1.25rem;
+    border: none;
+    border-radius: 0.3125rem;
+    font-size: 1rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #2575fc;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #1a5bbd;
+}
+
+/* =========================================
+   CARDS (Тени и Hover)
+   ========================================= */
+.features {
+    margin-top: 3.75rem;
+}
+
+.features h2 {
+    text-align: center;
+    margin-bottom: 1.875rem;
+    font-size: 2rem;
+}
+
+.cards-grid {
+    display: flex;
+    gap: 1.25rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 1.875rem;
+    border-radius: 0.9375rem;
+    width: 16.25rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    margin-bottom: 0.9375rem;
+    color: #2575fc;
+}
+
+.card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.card:hover {
+    transform: translateY(-0.625rem);
+    box-shadow: 0 1.25rem 1.5625rem -0.3125rem rgba(0,0,0,0.15), 0 0.625rem 0.625rem -0.3125rem rgba(0,0,0,0.04);
+    border-top-color: #ffcc00;
+}
+
+/* =========================================
+   GLASSMORPHISM
+   ========================================= */
+.glass-section {
+    position: relative;
+    height: 25rem;
+    margin-top: 5rem;
+    margin-bottom: 2.5rem;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.glass-bg-image {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, #7F00FF 0%, #0004ff 100%);
+    z-index: 1;
+}
+
+.glass-card {
+    position: relative;
+    z-index: 2;
+    width: 21.875rem;
+    padding: 2.5rem;
+    border-radius: 1.25rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 0.0625rem solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0.5rem 2rem 0 rgba(0, 0, 0, 0.3);
+    color: white;
+    text-align: center;
+}
+
+.glass-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.9375rem;
+    text-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.3);
+}
+
+.glass-card p {
+    margin-bottom: 1.5625rem;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* =========================================
+   ТИПОГРАФИКА
+   ========================================= */
+.practicum-section {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 0.9375rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.05);
+    margin-top: 3.75rem;
+    margin-bottom: 2.5rem;
+}
+
+.practicum-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.practicum-section p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.text-with-dropcap::first-letter {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #e74c3c;
+    float: left;
+    line-height: 1;
+    margin-right: 0.5rem;
+    margin-top: -0.2rem;
+}
+
+.styled-quote {
+    background-color: #f4f7f6;
+    border-left: 0.3rem solid #2575fc;
+    padding: 1.5rem 2rem;
+    margin: 2rem 0;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #444;
+    border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.styled-quote cite {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-style: normal;
+    color: #777;
+}
+
+/* =========================================
+   БЛОК ПРАКТИЧЕСКОГО ЗАДАНИЯ
+   ========================================= */
+.practicum-task-wrapper {
+    max-width: 56.25rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+    border-top: 2px dashed #ccc;
+}
+
+.practicum-task-wrapper h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.task-block {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.task-block h3 {
+    margin-bottom: 1rem;
+    color: #2575fc;
+}
+
+/* Задание 1: Box-sizing */
+.task-1-box {
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    border: 5px solid #e74c3c;
+    background-color: #f9ebea;
+    box-sizing: border-box;
+}
+
+/* Задание 2: Container */
+.task-2-container {
+    background-color: #e8f4f8;
+    border: 1px solid #2575fc;
+    padding: 1rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Задание 3: Margin Collapse */
+.task-3-margin {
+    border: 1px dashed #999;
+    padding: 10px;
+}
+
+.box-collapse-1 {
+    background-color: #ffcccc;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+.box-collapse-2 {
+    background-color: #ccffcc;
+    margin-top: 50px;
+    padding: 10px;
+}
+
+.solution-note {
+    margin-top: 20px;
+    background-color: #fff3cd;
+    padding: 10px;
+    border-left: 4px solid #ffc107;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   ЧЕК-ЛИСТ ПРАКТИКУМА
+   ========================================= */
+.checklist-practicum-wrapper {
+    max-width: 56.25rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+    border-top: 2px dashed #ccc;
+}
+
+.checklist-practicum-wrapper h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Бейдж (relative + absolute) */
+.badge-container {
+    position: relative;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.badge-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid #fff;
+}
+
+/* Модальное окно */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-window {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    z-index: 2001;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.modal-window h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.modal-window p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+/* =========================================
+   FLEXBOX КРИТЕРИИ
+   ========================================= */
+.practicum-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+.practicum-header .logo {
+    font-weight: bold;
+    font-size: 1.25rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.practicum-nav {
+    display: flex;
+    gap: 1rem;
+}
+
+.practicum-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.practicum-nav a:hover {
+    color: #ffcc00;
+}
+
+.practicum-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.practicum-card {
+    flex: 1 1 240px;
+    background-color: #e8f4f8;
+    border: 1px solid #2575fc;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.practicum-center-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    background-color: #f4f7f6;
+    border: 2px dashed #2575fc;
+    border-radius: 0.5rem;
+}
+
+.practicum-center-content {
+    background-color: #2575fc;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+}
+
+/* =========================================================
+   ЗАДАНИЕ 1: Адаптивная сетка repeat/minmax
+   ========================================================= */
+.grid-auto-fit {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #f0f0f0;
+    border-radius: 0.5rem;
+}
+
+.grid-item {
+    background-color: #2575fc;
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    border-radius: 0.5rem;
+    font-weight: bold;
+}
+
+/* =========================================================
+   ЗАДАНИЕ 2: Bento Grid (span 2)
+   ========================================================= */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 150px;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #333;
+    border-radius: 0.5rem;
+}
+
+.bento-item {
+    background-color: #e8f4f8;
+    border: 2px solid #2575fc;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #333;
+}
+
+.bento-item.big {
+    grid-column: span 2;
+    grid-row: span 2;
+    background-color: #ffcc00;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+/* =========================================================
+   ЗАДАНИЕ 3: Финальный проект (CSS Grid Layout)
+   ========================================================= */
+.module2-dashboard {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 1.5rem;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.dashboard-sidebar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.profile-mini {
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 1rem;
+}
+
+.mini-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffcc00;
+    margin-bottom: 0.5rem;
+}
+
+.dash-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.dash-nav a {
+    color: #bdc3c7;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    transition: background 0.3s;
+}
+
+.dash-nav a:hover,
+.dash-nav a.active {
+    background-color: #34495e;
+    color: white;
+}
+
+.dashboard-main {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.dash-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dash-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.dash-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-top: 4px solid #2575fc;
+}
+
+.big-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2575fc;
+    margin: 0.5rem 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #eee;
+    border-radius: 5px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #2ecc71;
+    border-radius: 5px;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    .module2-dashboard {
+        grid-template-columns: 1fr;
+    }
+}
